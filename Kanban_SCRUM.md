@@ -1,1 +1,0 @@
-https://trello.com/b/tZEprTUf/gran-cerdo-labo-i-2024****
